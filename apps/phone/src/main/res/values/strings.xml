@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Nagisumi Phone</string>
+    <string name="phone_title">Phone</string>
+    <string name="phone_empty_number">Enter a number</string>
+    <string name="phone_key_plus">International prefix</string>
+    <string name="phone_key_delete">Delete last digit</string>
+    <string name="phone_clear">Clear number</string>
+    <string name="phone_handoff">Open in Phone app</string>
+    <string name="phone_handoff_hint">Your current Phone app opens with this number. You decide whether to call.</string>
+    <string name="phone_number_rules">Use 3–15 digits. An international number starts with + and a nonzero digit.</string>
+    <string name="phone_unavailable">No current Phone app could open this number.</string>
+    <string name="phone_about">About Nagisumi Phone</string>
+    <string name="phone_about_scope">An early keypad preview. It does not receive or place calls, read contacts, or keep call history. Use your system Phone app for emergency calls.</string>
+    <string name="phone_credit" translatable="false">Based on Nagisumi by Pourya FA, https://github.com/PouryaFA81/Nagisumi-v2</string>
+    <string name="phone_license" translatable="false">GPL-3.0-or-later</string>
+</resources>

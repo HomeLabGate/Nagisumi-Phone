@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">تلفن ناگیسومی</string>
+    <string name="phone_title">تلفن</string>
+    <string name="phone_empty_number">شماره را وارد کنید</string>
+    <string name="phone_key_plus">پیش‌شمارهٔ بین‌المللی</string>
+    <string name="phone_key_delete">حذف آخرین رقم</string>
+    <string name="phone_clear">پاک کردن شماره</string>
+    <string name="phone_handoff">باز کردن در برنامهٔ تلفن</string>
+    <string name="phone_handoff_hint">این شماره در برنامهٔ فعلی تلفن باز می‌شود. تماس تنها با تصمیم شما برقرار می‌شود.</string>
+    <string name="phone_number_rules">۳ تا ۱۵ رقم وارد کنید. شمارهٔ بین‌المللی با + و سپس رقمی غیر از صفر شروع می‌شود.</string>
+    <string name="phone_unavailable">برنامهٔ فعلی تلفن نتوانست این شماره را باز کند.</string>
+    <string name="phone_about">دربارهٔ تلفن ناگیسومی</string>
+    <string name="phone_about_scope">نسخهٔ آزمایشی شماره‌گیر. تماس نمی‌گیرد و دریافت نمی‌کند، به مخاطبان دسترسی ندارد و تاریخچهٔ تماس نگه نمی‌دارد. برای تماس اضطراری، از برنامهٔ تلفن سیستم استفاده کنید.</string>
+</resources>
